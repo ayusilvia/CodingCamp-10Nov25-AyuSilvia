@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Ayu Silvia</title>
+    <meta name="description" content="Todo List - Ayu Silvia: simple brutalist to-do app with date, filter, delete, clear, and local storage persistence.">
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    
+</head>
+
+<body class="app">
+
+    <!-- Header section -->
+    <header class="header">
+        <h1>Todo List Apps</h1>
+    </header>
+
+    <!-- Main content goes here -->
+    <main>
+        <section class="form">
+            <form>
+                <label for="todo-input">Todo</label>
+                <input type="text" class="input" id="todo-input" placeholder="Enter a new todo item">
+                <label for="todo-date">Due date</label>
+                <input type="date" class="input" id="todo-date">
+            </form>
+            <button type="button" id="add-btn" class="btn btn-add" aria-label="Add Todo">Add Todo</button>
+            <div id="form-error" class="error" aria-live="polite"></div>
+        </section>
+
+        <section class="actions">
+            <label for="filter-select">Filter</label>
+            <select id="filter-select" class="select" aria-label="Filter Todos">
+                <option>All</option>
+                <option>Today</option>
+                <option>Upcoming</option>
+                <option>Past</option>
+            </select>
+            <label for="filter-text">Search</label>
+            <input type="text" id="filter-text" class="input" placeholder="Search todos" aria-label="Search Todos">
+            <button class="btn btn-clear" id="clear-btn" aria-label="Clear All Todos">Clear All Todos</button>
+        </section>
+
+        <section class="list-section">
+            <header>
+                <h2>List of Todos</h2>
+            </header>
+            <ul class="list" id="todo-list">
+                <li class="empty">No todos available</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+        <p>&copy; 2025 Todo List - Ayu Silvia</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
